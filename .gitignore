@@ -1,0 +1,23 @@
+# Dependencias y build
+node_modules/
+dist/
+.yarn/
+*.tsbuildinfo
+
+# Entorno — nunca subir rutas o secretos personales
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# ── Imágenes ──────────────────────────────────────────────
+# Originales externas (fuente primaria, fuera del control de versiones)
+Images/
+# Copia local de trabajo importada con `yarn images:import`
+source-images/
+# Artefactos generados por el pipeline (`yarn images:process`)
+public/media/generated/
+src/data/generated/*
+!src/data/generated/.gitkeep

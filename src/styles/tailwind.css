@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+/* Dark mode por atributo — preparado desde Fase 0, se activa en fases posteriores. */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* ── Tokens semánticos por tema ──────────────────────────── */
+:root {
+  --surface: #f5f1ea; /* hueso — nunca blanco puro */
+  --surface-strong: #ece6da;
+  --content: #1a1815; /* tinta cálida — nunca negro puro */
+  --content-muted: #8a8378;
+  --hairline: rgba(26, 24, 21, 0.16);
+}
+
+/* "Modo atardecer": cálido, no un dark gris genérico. */
+[data-theme='dark'] {
+  --surface: #14120f;
+  --surface-strong: #1e1b16;
+  --content: #ede7dc;
+  --content-muted: #a49c8d;
+  --hairline: rgba(237, 231, 220, 0.18);
+}
+
+/* ── Design tokens de marca ──────────────────────────────── */
+@theme {
+  --color-bone: #f5f1ea;
+  --color-ink: #1a1815;
+  --color-sand: #cbb99a;
+  --color-stone: #8a8378;
+  --color-sea: #27414a;
+  --color-dusk: #b0623c;
+
+  --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter Variable', system-ui, -apple-system, sans-serif;
+
+  /* Única curva de easing de marca (expo-out suave). */
+  --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Respiración entre secciones: 20–30vh según viewport. */
+  --spacing-section: clamp(7rem, 22vh, 15rem);
+  --spacing-gutter: clamp(1.25rem, 4vw, 4rem);
+}
+
+/* Colores semánticos que responden al tema. */
+@theme inline {
+  --color-surface: var(--surface);
+  --color-surface-strong: var(--surface-strong);
+  --color-content: var(--content);
+  --color-content-muted: var(--content-muted);
+  --color-hairline: var(--hairline);
+}
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply bg-surface font-sans text-content;
+    font-optical-sizing: auto;
+  }
+  ::selection {
+    background: var(--color-sand);
+    color: var(--color-ink);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
