@@ -17,7 +17,5 @@ dist/
 Images/
 # Copia local de trabajo importada con `yarn images:import`
 source-images/
-# Artefactos generados por el pipeline (`yarn images:process`)
-public/media/generated/
-src/data/generated/*
-!src/data/generated/.gitkeep
+# NOTA: los artefactos generados (public/media/generated/ y src/data/generated/)
+# SÍ se versionan para que el deploy en Vercel tenga imágenes y manifiesto.

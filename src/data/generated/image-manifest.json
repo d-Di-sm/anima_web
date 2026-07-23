@@ -1,0 +1,2921 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-22T18:47:55.588Z",
+  "images": {
+    "general/animavillage-abril-0297": {
+      "id": "general/animavillage-abril-0297",
+      "name": "animavillage-abril-0297",
+      "category": "general",
+      "sourceFile": "AnimaVillage_Abril_0297.tif",
+      "width": 4160,
+      "height": 6240,
+      "aspectRatio": 0.6667,
+      "dominant": "#181828",
+      "placeholder": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAABQBQCdASoYACQAPu1usFKppiSipWmZMB2JQBibC5nPhDT9IqTCQxpP+MHm0/Ect605pMAA/vayUZ7xpGU2kEl2J6kZV2NNMxF0Lq6XVCY/oh2gwJJ2sYs354iPIyFTv9JL+N7x2Tjly1Aby4rc+mOZtMVputcc7odwahoP0duHtftImuz2GKcm565Tqb4Rrl4zCR+IXc/DsglNSjcdL/sDz0gEazYINHR47pkvueavI7LFkyJS6GGdiKFJxJzYF2Ny1ADY0AA=",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0297-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-abril-0353": {
+      "id": "general/animavillage-abril-0353",
+      "name": "animavillage-abril-0353",
+      "category": "general",
+      "sourceFile": "AnimaVillage_Abril_0353.tif",
+      "width": 3948,
+      "height": 5272,
+      "aspectRatio": 0.7489,
+      "dominant": "#d8d8d8",
+      "placeholder": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAADQBgCdASoYACAAPu1gqE2ppSOiMAgBMB2JYgDCsvKGXVxLqO7gFWJQvgmK94UH82tE/+QWzvlL78q5h2v5gQAA/jjv6vLNUe4umS9rzzPjk5VYZO3ddBnbV2+iElIgsnB6k9WNyL1SmHy/pziVfVQRQFDILs2OlUeEgfn4elTATo8LZV+rI02vJ06/LaPJzNcAlq9Psl1ZqrGvWOuRgP6tno0z0fxs5US2eRqPC2WGujWAeBGPELXmvV0a/exCUDwLxk1MTvdtXWCS1etqZ5zPzSqI06L5seV+Wm09Juo52s3RveglRz4G5KyXuxT8PKJ4VMqo40IX0OD2AAA=",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-480.avif",
+          "width": 480,
+          "height": 641,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-480.webp",
+          "width": 480,
+          "height": 641,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-480.jpg",
+          "width": 480,
+          "height": 641,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-768.avif",
+          "width": 768,
+          "height": 1026,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-768.webp",
+          "width": 768,
+          "height": 1026,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-768.jpg",
+          "width": 768,
+          "height": 1026,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-1200.avif",
+          "width": 1200,
+          "height": 1602,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-1200.webp",
+          "width": 1200,
+          "height": 1602,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-1200.jpg",
+          "width": 1200,
+          "height": 1602,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-1600.avif",
+          "width": 1600,
+          "height": 2137,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-1600.webp",
+          "width": 1600,
+          "height": 2137,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-1600.jpg",
+          "width": 1600,
+          "height": 2137,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-2200.avif",
+          "width": 2200,
+          "height": 2938,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-2200.webp",
+          "width": 2200,
+          "height": 2938,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0353-2200.jpg",
+          "width": 2200,
+          "height": 2938,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-abril-0405": {
+      "id": "general/animavillage-abril-0405",
+      "name": "animavillage-abril-0405",
+      "category": "general",
+      "sourceFile": "AnimaVillage_Abril_0405.tif",
+      "width": 3840,
+      "height": 5760,
+      "aspectRatio": 0.6667,
+      "dominant": "#685848",
+      "placeholder": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAADwBgCdASoYACQAPu1oqE8ppiOiKqwBMB2JZAC2+6Hlyw6qhlcH5qrqw6LGS8Voe3uU9Nk/+x/sWbvDR6LmN09QAPabxtUoM35wMnF2CRYFi1OHbDNS7SmPmHXlFHB8cBJOJbQHq+uLnapo9LplKLTeGLQfN5kjYnNeuNjtrJWzO70CPpJPoZ5CXWiki5zcJkpspzm1L51uJHqLsQZc2dQ9PNi84FbqKSFQAAGA5iUgAM3MNJrG+157gf18Jl21mejg9kYk8Dm06g5gio68SbVpAF37TB68cRFiW/fYxSUBi7l5ctFMrVEjzant5Zuk7XknKV1dpHuLxmRvkUxoNuJ+SaqfvNoqIDhuvf+Sqhg7M6ySbo+KlBXQZwjNxd3xafOAAA==",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0405-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-abril-0535": {
+      "id": "general/animavillage-abril-0535",
+      "name": "animavillage-abril-0535",
+      "category": "general",
+      "sourceFile": "AnimaVillage_Abril_0535.tif",
+      "width": 3840,
+      "height": 5760,
+      "aspectRatio": 0.6667,
+      "dominant": "#181818",
+      "placeholder": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBgCdASoYACQAPu1irFCppSQiqrgMATAdiWUAyyxF5zK4pGHZxBkNpc/ywNdH+MLuLs6eeOi6oplgAP7sOM358TVhbU+8q7G4PCg9RlGQyEsfa59RxtSMC3CdlYB+jbS2KdfSWt1c2Mucz4RH/m3tCNeixTTpU5FperE5kQkWv983GTfQOHVFaTwK4bF860q4nngxx1q7za9nF4gMxIAA",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0535-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-abril-0598": {
+      "id": "general/animavillage-abril-0598",
+      "name": "animavillage-abril-0598",
+      "category": "general",
+      "sourceFile": "AnimaVillage_Abril_0598.tif",
+      "width": 3840,
+      "height": 5760,
+      "aspectRatio": 0.6667,
+      "dominant": "#686868",
+      "placeholder": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAAAQBgCdASoYACQAPu1uqVAppqOiqrgMATAdiUAWnQi89qxhGu5thmtG1/p5YTs49UKePckcrjrHBjgA/kB6fpgE98o7vYVtqtticSKP4NPIG/tfGuwfTXXHIeg2y/Mhojl5A+CiLuKbZLfkCF/oMLorlGiLjDKW6qtsBTPvuVt424C2z5zW1i/A686Ttu4K4GnP5+5K5x3qt+0N0feQpvVwekpFDpzeH4q82EYua0UBcAFpmIneUi6Yp6LuzpV1UhwRvLMllYS5VLwAAAA=",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-0598-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-abril-1166": {
+      "id": "general/animavillage-abril-1166",
+      "name": "animavillage-abril-1166",
+      "category": "general",
+      "sourceFile": "AnimaVillage_Abril_1166.tif",
+      "width": 3840,
+      "height": 5760,
+      "aspectRatio": 0.6667,
+      "dominant": "#081828",
+      "placeholder": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABwBgCdASoYACQAPulgp02pJaOiNVgIASAdCWoAsR8OQZX3V54Aq/QZJz/aY70CWtXmvm4NWz8IicRx4aAA3Y/DRsEf7MeWLOpHFemSKwvDJsM2uQSfmaunfmwt4vI2eZ/S+zMOpOctlZgD0cTujkWtaGO1/wtMhrs7rED9oMHe2CM3X1hF1dP34qtTuhbUztWr8tX9cVf5/w1WkxkQx11G23AuJXGBXwYJqzYigtVNYUQlM2fqxR1N+hF5OAAAAAA=",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-abril-1166-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-may-0003": {
+      "id": "general/animavillage-may-0003",
+      "name": "animavillage-may-0003",
+      "category": "general",
+      "sourceFile": "AnimaVillage_May_0003.tif",
+      "width": 3840,
+      "height": 5760,
+      "aspectRatio": 0.6667,
+      "dominant": "#c8c8b8",
+      "placeholder": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAAAQBwCdASoYACQAPu1irE2ppaSiKqwBMB2JYwC90BS6+WD0T2uunGkC752H89sRGh91zheVocZ5SitIaPYlO4dWQAD+1sY8lUk1Im0aAWWuMpUlqTfaQFcOD5v3AR52bMeYulU+OWfxvflA4sofzMOytEtIesBpCzM7WepXCJYT3yPzp0le4JVf6mPt8f0RUx73EfY0NZRT+m8rl3b4hV/Xe/M5rRE8iYAwav3kA0koEA47TpMx7685xZHm09hKuNTo1ymmQtS2imB4mOhsIhsdsI06KAAA",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-may-0003-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0003-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-may-0444": {
+      "id": "general/animavillage-may-0444",
+      "name": "animavillage-may-0444",
+      "category": "general",
+      "sourceFile": "AnimaVillage_May_0444.tif",
+      "width": 5272,
+      "height": 3948,
+      "aspectRatio": 1.3354,
+      "dominant": "#282828",
+      "placeholder": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBQCdASoYABIAPu1qrVEppaQiqAqpMB2JQBdmZl1shCySedqqO4mhIRrFogYpT2OK0SRuAAD82V5zJkKYQEgqTp52udDnZwZbLmJZZlxEJJiocXq4WUFsHLvDuwURIwuUEsGbnNNcLlFb+3ygRmh0JDq8RzlLUskGWWkMLLzQ084VZgYv3BKMN7/dE6EPbFzFg7ornUgm/0R+nx0DU1uNPx+FgVhvVSWy72eAAAA=",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-may-0444-480.avif",
+          "width": 480,
+          "height": 359,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-480.webp",
+          "width": 480,
+          "height": 359,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-480.jpg",
+          "width": 480,
+          "height": 359,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-768.avif",
+          "width": 768,
+          "height": 575,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-768.webp",
+          "width": 768,
+          "height": 575,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-768.jpg",
+          "width": 768,
+          "height": 575,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-1200.avif",
+          "width": 1200,
+          "height": 899,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-1200.webp",
+          "width": 1200,
+          "height": 899,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-1200.jpg",
+          "width": 1200,
+          "height": 899,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-1600.avif",
+          "width": 1600,
+          "height": 1198,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-1600.webp",
+          "width": 1600,
+          "height": 1198,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-1600.jpg",
+          "width": 1600,
+          "height": 1198,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-2200.avif",
+          "width": 2200,
+          "height": 1647,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-2200.webp",
+          "width": 2200,
+          "height": 1647,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0444-2200.jpg",
+          "width": 2200,
+          "height": 1647,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-may-0463": {
+      "id": "general/animavillage-may-0463",
+      "name": "animavillage-may-0463",
+      "category": "general",
+      "sourceFile": "AnimaVillage_May_0463.tif",
+      "width": 5272,
+      "height": 3948,
+      "aspectRatio": 1.3354,
+      "dominant": "#787888",
+      "placeholder": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAABQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JaACsMsxONIladm6fj7xKQh7TciOAIlvhoeAA/qoTwGHbwY61SdZ9erX5gQLRFtmvHneWgGAJY4drnJj+iNcLbkVZAkKDVDAJkVpwV9iSk+KemPK3Qte5WH/1jmP8AyNfTwzIpWB0R15movzMad5VN8AmbX/MTuHD+vZ87Zzj1fkgZlqjUUPYEAebdnyFhusbOjAIS+apF+C6qSquE5UZ5fuFqnq+Uhl6BFWJLtvNvLutMdv/tU/vaLLOOXQxRwAAAA==",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-may-0463-480.avif",
+          "width": 480,
+          "height": 359,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-480.webp",
+          "width": 480,
+          "height": 359,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-480.jpg",
+          "width": 480,
+          "height": 359,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-768.avif",
+          "width": 768,
+          "height": 575,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-768.webp",
+          "width": 768,
+          "height": 575,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-768.jpg",
+          "width": 768,
+          "height": 575,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-1200.avif",
+          "width": 1200,
+          "height": 899,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-1200.webp",
+          "width": 1200,
+          "height": 899,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-1200.jpg",
+          "width": 1200,
+          "height": 899,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-1600.avif",
+          "width": 1600,
+          "height": 1198,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-1600.webp",
+          "width": 1600,
+          "height": 1198,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-1600.jpg",
+          "width": 1600,
+          "height": 1198,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-2200.avif",
+          "width": 2200,
+          "height": 1647,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-2200.webp",
+          "width": 2200,
+          "height": 1647,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-may-0463-2200.jpg",
+          "width": 2200,
+          "height": 1647,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-virroylola-0001": {
+      "id": "general/animavillage-virroylola-0001",
+      "name": "animavillage-virroylola-0001",
+      "category": "general",
+      "sourceFile": "AnimaVillage_VirroyLola_0001.tif",
+      "width": 5272,
+      "height": 3948,
+      "aspectRatio": 1.3354,
+      "dominant": "#787898",
+      "placeholder": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADwBACdASoYABIAPu1qrFCppaQiqAqpMB2JQBOmWoAUgTYBJbBGtcrqjGmCjjgXzAAA/RNpGyXkvsZVQmN6g7mhftdcJzxbYwPrPXbK7D4auloZHsZzEUTfTv4ZoL6ywijc2bcA98f9MVMYFFCS65LKmefyyDKDu2f7DKcZePoysbKmj+WeYoeDMjiT/DzmSafAMbQ2DecAUGsVMcAAAA==",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-480.avif",
+          "width": 480,
+          "height": 359,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-480.webp",
+          "width": 480,
+          "height": 359,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-480.jpg",
+          "width": 480,
+          "height": 359,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-768.avif",
+          "width": 768,
+          "height": 575,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-768.webp",
+          "width": 768,
+          "height": 575,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-768.jpg",
+          "width": 768,
+          "height": 575,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-1200.avif",
+          "width": 1200,
+          "height": 899,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-1200.webp",
+          "width": 1200,
+          "height": 899,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-1200.jpg",
+          "width": 1200,
+          "height": 899,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-1600.avif",
+          "width": 1600,
+          "height": 1198,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-1600.webp",
+          "width": 1600,
+          "height": 1198,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-1600.jpg",
+          "width": 1600,
+          "height": 1198,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-2200.avif",
+          "width": 2200,
+          "height": 1647,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-2200.webp",
+          "width": 2200,
+          "height": 1647,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0001-2200.jpg",
+          "width": 2200,
+          "height": 1647,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-virroylola-0002": {
+      "id": "general/animavillage-virroylola-0002",
+      "name": "animavillage-virroylola-0002",
+      "category": "general",
+      "sourceFile": "AnimaVillage_VirroyLola_0002.tif",
+      "width": 2153,
+      "height": 2691,
+      "aspectRatio": 0.8001,
+      "dominant": "#385878",
+      "placeholder": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACQBQCdASoYAB4APu1qrFEppaQiqAqpMB2JaAC1F3aMAAsUetWMe1rYWa+aEqG+BEfygJbu4AD+69i1LJ7LycrNA07Q/q35zn4W6G2jHHfh/5r3ZCBhKOmciZ929eeYmnR5NcFXhmjgyOWeppaaa9EP3qGrMMUyPUZYJfqnK4Pxj48mETEwIYe00ttqfRwyaq7eNP+N7ZT5OE5hQygIKF+hzWbpdnP92sXVtakB8jbkvdg7MdfS3BqCfOqaAAAA",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-480.avif",
+          "width": 480,
+          "height": 600,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-480.webp",
+          "width": 480,
+          "height": 600,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-480.jpg",
+          "width": 480,
+          "height": 600,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-768.avif",
+          "width": 768,
+          "height": 960,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-768.webp",
+          "width": 768,
+          "height": 960,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-768.jpg",
+          "width": 768,
+          "height": 960,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-1200.avif",
+          "width": 1200,
+          "height": 1500,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-1200.webp",
+          "width": 1200,
+          "height": 1500,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-1200.jpg",
+          "width": 1200,
+          "height": 1500,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-1600.avif",
+          "width": 1600,
+          "height": 2000,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-1600.webp",
+          "width": 1600,
+          "height": 2000,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0002-1600.jpg",
+          "width": 1600,
+          "height": 2000,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-virroylola-0009": {
+      "id": "general/animavillage-virroylola-0009",
+      "name": "animavillage-virroylola-0009",
+      "category": "general",
+      "sourceFile": "AnimaVillage_VirroyLola_0009.jpg",
+      "width": 3840,
+      "height": 5760,
+      "aspectRatio": 0.6667,
+      "dominant": "#888888",
+      "placeholder": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACQBgCdASoYACQAPu1mpk6ppaMiKq35MB2JQBadAsmqYhVovIUkjDs4EtKc5wzLuorWJdvdN9M+ncRjiiLAAPxLnVWEYa2gCviFEwXZwSSEhG8NEGv7Oim90eYMYzCPW9AVFn3EW4Z3RPRjTyFrdxD4xbI6vUaOcPOKGzWvmHtUQ1Me+Om6eBhC6bILE9HOxx19xY+Wsw0n9Z1JhN4MQk8veuZSzgoZi5tZvLxOjBFkFtugxGR+xWxGoGwRbd4TUZwCVngsIo+bRxkn6B+AAA==",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0009-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-virroylola-0012": {
+      "id": "general/animavillage-virroylola-0012",
+      "name": "animavillage-virroylola-0012",
+      "category": "general",
+      "sourceFile": "AnimaVillage_VirroyLola_0012.tif",
+      "width": 4000,
+      "height": 6000,
+      "aspectRatio": 0.6667,
+      "dominant": "#685848",
+      "placeholder": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBQCdASoYACQAPu1uslKppiSipWmZMB2JQBfnBGbPeIzUMmCb+3JP8aGo/koWC7dergAA/tkHNUnduQGt3met3mnG/R9oHXIpBKoPk8iRC2WkWv8o4yhMGt4hiQ8fiMfy40Uh7rV8NNf8mUP5aV/3FKCCJejMrO8KKQVH90igKoavGo1MnqqXnm+f+O9+eNBXh3+C4faJAAAA",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0012-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillage-virroylola-0043": {
+      "id": "general/animavillage-virroylola-0043",
+      "name": "animavillage-virroylola-0043",
+      "category": "general",
+      "sourceFile": "AnimaVillage_VirroyLola_0043.tif",
+      "width": 4000,
+      "height": 6000,
+      "aspectRatio": 0.6667,
+      "dominant": "#483838",
+      "placeholder": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQBQCdASoYACQAPu1mqE2ppiOiMBVdUTAdiUAVJPrAI72g/wEzdYgvVVy9fkhYDczYzqJA0vBgAP4hXl0m6aNmp10zTs3Sx2cEB1yBpj1N234up908M3r7BCRavnzBnJpsGNxU0qcNzH36e40QpJMAlTCSZk4L+iN8vqDIiURKUbK07zuoWDiK6DyDuzMrhhrE6qm8ihnkwGvrGAA=",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillage-virroylola-0043-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillagea-1409": {
+      "id": "general/animavillagea-1409",
+      "name": "animavillagea-1409",
+      "category": "general",
+      "sourceFile": "AnimaVillageA_1409.tif",
+      "width": 4160,
+      "height": 6240,
+      "aspectRatio": 0.6667,
+      "dominant": "#d8d8d8",
+      "placeholder": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAADQBQCdASoYACQAPuFepU2opSOiNVv4ARAcCUAVw4Qpo9tGGl/mT0wCvyFvFKxMYpxZm6R+gkLAAMsjrEifGJZsduUNpzQ0EJSLPL7oMj77Qbw74+rXI5brqTjFdQbzWcPU7LWFK0h9YtQOA+5IyBrtG87gVhxGMJtRUBBY+OHih9XItwpiD7lT/4KD9P1pLz06sUtN0uuu9bgCYpxaiEZ4R9ZzEhaPIStecCTuBdv5HFl6nvJtZWg9AFEuCThghy+NSbbvsKcdm7PvxJptWfsJmJ3uxNrzS3AAAA==",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillagea-1409-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1409-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillagea-1529": {
+      "id": "general/animavillagea-1529",
+      "name": "animavillagea-1529",
+      "category": "general",
+      "sourceFile": "AnimaVillageA_1529.tif",
+      "width": 4160,
+      "height": 6240,
+      "aspectRatio": 0.6667,
+      "dominant": "#d8d8d8",
+      "placeholder": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAADQBgCdASoYACQAPuVkpk2pJiOiNVgIASAciWMAuDMt4SKX3SWpFqlINHW/bmTraBseLsbmhzekQxcv3/eK3gAA/mtbcJ5uOKBJrGYZsTxv811JkWIV+hv/HVlaTJyFcRpiLkwwD3yGO6QElk2t54PsGsvCioo/ztDbwNsx/a2iM4PxvAFtHzuByl3pCDoEQRLrKFU7CNZfxRgubd13X5zusKs7ySS03Mor6Q5I0l/Om1V0rCcWEH2Mxc4a0MPA0bPV0TZW4S2ym7ShDFBgALQddpSTlux8dC2b7CwF7IchOcVV7S1S3VO8cnwgAAAA",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillagea-1529-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1529-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillagea-1735": {
+      "id": "general/animavillagea-1735",
+      "name": "animavillagea-1735",
+      "category": "general",
+      "sourceFile": "AnimaVillageA_1735.tif",
+      "width": 4160,
+      "height": 6240,
+      "aspectRatio": 0.6667,
+      "dominant": "#181818",
+      "placeholder": "data:image/webp;base64,UklGRhYBAABXRUJQVlA4IAoBAABwBgCdASoYACQAPt1apE2opSOiNUgBEBuJQBYj3z9ACCIRidUyh7fsDr44/oNUxzX1cBJ1T6AGGld8YoAA/k5cOivefRZc58CBeET9FCtdM2D9B0iU6a5g+vFiS2kdVNhpraW3svpL+wn64sQDC/E0X065nMfsI7j7k01ZT72USpfRWcfEgu/14etWy8AkRyWo7XRWU1ff7tzDET10e8oEgkH8wdRbchtUW0zhALBi8KWgYzIhkg2CjG1dkY1s6iwWU1a+70itr4B6SFDVMQvvb6PC4RmPjmBV9ZH/EdGJDQ0I+LruMST619xI0UlMZpbBuuOAdPiTQvpGPZlVeaJTVSvsiQqExGlQAA==",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillagea-1735-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1735-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillagea-1782": {
+      "id": "general/animavillagea-1782",
+      "name": "animavillagea-1782",
+      "category": "general",
+      "sourceFile": "AnimaVillageA_1782.tif",
+      "width": 3699,
+      "height": 5549,
+      "aspectRatio": 0.6666,
+      "dominant": "#282818",
+      "placeholder": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAABwBgCdASoYACQAPu1urlIppiQipWsxMB2JQBdmdgXoJokgy1eG9SP7fZMXa1KgbP1aTaxbDySd3lsGUgAA/naBMJjwlphZ/wKm8jmg4RQDrhO14aM3DthE1E9e3N9x7T9cI8jEi0iLI67oOxd3GExvDCiLhAHrDf5hYlbL5VXRBi0yGQWloXgNT3exhJ0+AjM/hiwJHq6mHK6gM3WKbdhajUZo/4R4pQHfwK6LxCyfFMJGRFZXh9RdSDZCB9m1YDpwxIN65/MqQSjAbkKY1/g4TeEk2RDlrqAT1bcjcQZwAAAA",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillagea-1782-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1782-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillagea-1791": {
+      "id": "general/animavillagea-1791",
+      "name": "animavillagea-1791",
+      "category": "general",
+      "sourceFile": "AnimaVillageA_1791.tif",
+      "width": 4160,
+      "height": 6240,
+      "aspectRatio": 0.6667,
+      "dominant": "#181818",
+      "placeholder": "data:image/webp;base64,UklGRhQBAABXRUJQVlA4IAgBAAAQBgCdASoYACQAPu1orlAppaQipWzJMB2JYgC/a19FoAdK7Xw+FggKhkomFup58sYVCcRt5DEHBSAA+p8NB5MOC/JG8gt2jmxoXnDWECG/4umMpReMTjlbSCc2mY6DA3e+wqhGtLb5TL9pAVOVM1Rm4H4XL5nkDRp3X8hiT2ZB9cNVVo/F0M03DHZgUkPUVHw69uTenRzgEmAohQM7dlDOi4x23KxjvR/yuCzvDnS5fxFANyBaNMrD4+yDXm52eEOEKvXInNrfwXojisHNGlWWacvo03qyiISpusWr6T+5+qH+qOllJv9GRXG+rhQcctgS61GIU42baDsD5qG7+ejS8PyTgdkAAAA=",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillagea-1791-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1791-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillagea-1809": {
+      "id": "general/animavillagea-1809",
+      "name": "animavillagea-1809",
+      "category": "general",
+      "sourceFile": "AnimaVillageA_1809.tif",
+      "width": 3840,
+      "height": 5760,
+      "aspectRatio": 0.6667,
+      "dominant": "#080808",
+      "placeholder": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAACwBQCdASoYACQAPu1srFEppiQipWzJMB2JYgC+e8fBASZS8G8afH3HYWQB7m+k52uwFwzU5ogA/gjXIf9WE8nDzjU8wblOSXXAzWMH2MYNrMq4gugzhdHiWJZWWWgwbPUV2GTn74HFNABLt4cIn4TjLq1ZcYKrL+eCKIxejtV8Hj/LgxwDQwxxccbv3H9XwCNI8p/xp16SN46TzwYL4RXXmkrPOaQXtYanc3Xxq7cMpivVSQHsLXl4WEoysvmxFHw5x9m+pqSQhlKy60kta/kmhD/u+rXnrt+AAAAA",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillagea-1809-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-1809-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/animavillagea-2304": {
+      "id": "general/animavillagea-2304",
+      "name": "animavillagea-2304",
+      "category": "general",
+      "sourceFile": "AnimaVillageA_2304.tif",
+      "width": 4160,
+      "height": 6240,
+      "aspectRatio": 0.6667,
+      "dominant": "#281818",
+      "placeholder": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAAAQBgCdASoYACQAPu1yrVMppqOipWmZMB2JQBajXkETt5P4vpMTCyNOpaYWS23AuemrztWBZItB0AAA96C91uqSIpnUQWbBfYPPi7GOP3e8OzYJY0hj26qKLHhNKI3rqFPaRS1B1PbEIa53AG8q+BtHa3kFnh1lKo8PH+a23pT7TgPy+DwFQTOY1HRMZ3ClOSDy1fSTJ0ljiabOAA1lKxnJuLpBhjGkpUjVlrue/dTd+h1VjWjPzKMzZ0rVq/fQjmQvozgiiEJBsyqrOk52GkfNrcN3JLxg8l+Bd5kJA7M+ocSBAuPbxQxGwz4YYAAA",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/animavillagea-2304-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-1200.avif",
+          "width": 1200,
+          "height": 1800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-1200.jpg",
+          "width": 1200,
+          "height": 1800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-1600.avif",
+          "width": 1600,
+          "height": 2400,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-1600.jpg",
+          "width": 1600,
+          "height": 2400,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-2200.avif",
+          "width": 2200,
+          "height": 3300,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-2200.webp",
+          "width": 2200,
+          "height": 3300,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/animavillagea-2304-2200.jpg",
+          "width": 2200,
+          "height": 3300,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/dji-20251121224549-0072-d-websize-2": {
+      "id": "general/dji-20251121224549-0072-d-websize-2",
+      "name": "dji-20251121224549-0072-d-websize-2",
+      "category": "general",
+      "sourceFile": "DJI_20251121224549_0072_D_websize-2.jpg",
+      "width": 1600,
+      "height": 900,
+      "aspectRatio": 1.7778,
+      "dominant": "#080808",
+      "placeholder": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOmUAA5zi6L+KAC6tTAAP50xKjaDE2cqPtQhaDPwzxEYwa/vL82wEhHirZuizn9a5zxhPaIGxQ5N6vfWnm16P4aF0+hQeIwN5H03+X4qXfROqOwUngPCfCUQ4/FgtZir3uTR3KLqFYgIfmHTKY8bTgAAA==",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-480.avif",
+          "width": 480,
+          "height": 270,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-480.webp",
+          "width": 480,
+          "height": 270,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-480.jpg",
+          "width": 480,
+          "height": 270,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-768.avif",
+          "width": 768,
+          "height": 432,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-768.webp",
+          "width": 768,
+          "height": 432,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-768.jpg",
+          "width": 768,
+          "height": 432,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-1200.avif",
+          "width": 1200,
+          "height": 675,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-1200.jpg",
+          "width": 1200,
+          "height": 675,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-1600.avif",
+          "width": 1600,
+          "height": 900,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dji-20251121224549-0072-d-websize-2-1600.jpg",
+          "width": 1600,
+          "height": 900,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/dsc-4816-websize-3": {
+      "id": "general/dsc-4816-websize-3",
+      "name": "dsc-4816-websize-3",
+      "category": "general",
+      "sourceFile": "DSC_4816_websize-3.jpg",
+      "width": 1600,
+      "height": 1067,
+      "aspectRatio": 1.4995,
+      "dominant": "#685838",
+      "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoYABAAPu1iqU2ppaQiMAgBMB2JQBOmUABWZDX4P/wWfQVfqAD+y/sfH2MQ62fnxCxGMIVJnq5fFLh92SDbVyToDc1nR7R4KP7SRA6gcVWslW0Fa7A+hoxvl4SjJwbH0zohbA2gIQGXSSOLzAZCG5hL9o+ZrOi0lLc5irEwjdMxwWfEhv44UoD/EMAAAA==",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-480.avif",
+          "width": 480,
+          "height": 320,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-480.webp",
+          "width": 480,
+          "height": 320,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-480.jpg",
+          "width": 480,
+          "height": 320,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-768.avif",
+          "width": 768,
+          "height": 512,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-768.webp",
+          "width": 768,
+          "height": 512,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-768.jpg",
+          "width": 768,
+          "height": 512,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-1200.avif",
+          "width": 1200,
+          "height": 800,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-1600.avif",
+          "width": 1600,
+          "height": 1067,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4816-websize-3-1600.jpg",
+          "width": 1600,
+          "height": 1067,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/dsc-4825-websize": {
+      "id": "general/dsc-4825-websize",
+      "name": "dsc-4825-websize",
+      "category": "general",
+      "sourceFile": "DSC_4825_websize.jpg",
+      "width": 1067,
+      "height": 1600,
+      "aspectRatio": 0.6669,
+      "dominant": "#483828",
+      "placeholder": "data:image/webp;base64,UklGRh4BAABXRUJQVlA4IBIBAADwBgCdASoYACQAPu1oq1GppaOiqrgKATAdiWMAthcxyZ5lsYpTVa3lODoI2PKeIRlFOFJ5bO88oorbTo3affTgAP7pKcKKbBsKoXTxCbN3saZt4xVRUqKH8MA/DLce2hkSMGzu9pm69VtUsswrJ4LWO/e/MFJ4DG7Lb6WilVI03nRw1V4Lb7AVMo2yDtTpgRHWyZw3D1dGmKdcJar3hN725xD4OTMeikxqgqp2uXLMfQtuuzobpxWG0kOzf17eGKylXUmT/6lcuTA4LiYsO14i/imlvOyQfjqciJ646UiM4jIXlCcU07DGMOQYDNjjIBpnMHI6MM5fpfEOgRkg0d/1JsRDI9sZM+GSRyjZZhQpwAAA",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/dsc-4825-websize-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4825-websize-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4825-websize-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dsc-4825-websize-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4825-websize-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4825-websize-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/dsc-4851-websize-2": {
+      "id": "general/dsc-4851-websize-2",
+      "name": "dsc-4851-websize-2",
+      "category": "general",
+      "sourceFile": "DSC_4851_websize-2.jpg",
+      "width": 1067,
+      "height": 1600,
+      "aspectRatio": 0.6669,
+      "dominant": "#080808",
+      "placeholder": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAAAQBgCdASoYACQAPu1yslKppqSipWmZMB2JQBOgt0CNc+gkQ0nFbshOUGwSW3B7AcsZbEGOLCmIBgAA/voEFtwPcCJAM4VIgCTowipAwuX1S6MQ5E3HkFhl2J9xigSkk8j4BI+PMzhVe8asbtjaZBrj1w5OPQ0pn5X6Top90hwVdmvl3YDH42Yuur+Zb2WvwAxIBfkHIQI8H303pvoX4mkg/dwHvEf66/POiNwqx0Jl0WL3PTVACYd2YM1My3b2xwihCQ64PmivSAAA",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/dsc-4851-websize-2-480.avif",
+          "width": 480,
+          "height": 720,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4851-websize-2-480.webp",
+          "width": 480,
+          "height": 720,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4851-websize-2-480.jpg",
+          "width": 480,
+          "height": 720,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dsc-4851-websize-2-768.avif",
+          "width": 768,
+          "height": 1152,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4851-websize-2-768.webp",
+          "width": 768,
+          "height": 1152,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4851-websize-2-768.jpg",
+          "width": 768,
+          "height": 1152,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/dsc-4864-websize-2": {
+      "id": "general/dsc-4864-websize-2",
+      "name": "dsc-4864-websize-2",
+      "category": "general",
+      "sourceFile": "DSC_4864_websize-2.jpg",
+      "width": 1600,
+      "height": 900,
+      "aspectRatio": 1.7778,
+      "dominant": "#080808",
+      "placeholder": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JQBOgA+TKKlY0ezPRFg3zAAD9vgEndVcPj4syHZGXwwS3wSZCdPGj/fQAD1ZaWbeuxCw2aNhjaUWTPfV1u8W1BVdRw0hG2RQAvo7bQnO68pJhKQ6WDDbbWsHQKf31lFr2t7AkiMCeeNSCQAA=",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-480.avif",
+          "width": 480,
+          "height": 270,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-480.webp",
+          "width": 480,
+          "height": 270,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-480.jpg",
+          "width": 480,
+          "height": 270,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-768.avif",
+          "width": 768,
+          "height": 432,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-768.webp",
+          "width": 768,
+          "height": 432,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-768.jpg",
+          "width": 768,
+          "height": 432,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-1200.avif",
+          "width": 1200,
+          "height": 675,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-1200.jpg",
+          "width": 1200,
+          "height": 675,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-1600.avif",
+          "width": 1600,
+          "height": 900,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/dsc-4864-websize-2-1600.jpg",
+          "width": 1600,
+          "height": 900,
+          "format": "jpeg"
+        }
+      ]
+    },
+    "general/zimm-los-cabos-4x5-6": {
+      "id": "general/zimm-los-cabos-4x5-6",
+      "name": "zimm-los-cabos-4x5-6",
+      "category": "general",
+      "sourceFile": "ZIMM LOS CABOS_4x5  (6).jpg",
+      "width": 4628,
+      "height": 5785,
+      "aspectRatio": 0.8,
+      "dominant": "#a8a8a8",
+      "placeholder": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAwBQCdASoYAB4APu1qqU8ppiOiMBgIATAdiUAWHbvLTGNEfJNGMcpc3msGWcqJqa+tAAD+hmDYHX8e1YeSlcPu/HTItrhDP9RcLJ3HGwshMhmhCR/0kebWwisITAcZ3nzU+0Oz882Zv6QIMeyXPO5lyYbC5aJCqn4WN8H3udRMNxG9vIDhMket4d0g9uglAy7ZWKx/4h9gVqCgK83GFcrZ+i67dbdZs0ASzsALbUSrcHb/mNFy8UV+4FAi+BzB1hw6uqYlQAA=",
+      "formats": [
+        "avif",
+        "webp",
+        "jpeg"
+      ],
+      "widths": [
+        480,
+        768,
+        1200,
+        1600,
+        2200
+      ],
+      "variants": [
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-480.avif",
+          "width": 480,
+          "height": 600,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-480.webp",
+          "width": 480,
+          "height": 600,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-480.jpg",
+          "width": 480,
+          "height": 600,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-768.avif",
+          "width": 768,
+          "height": 960,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-768.webp",
+          "width": 768,
+          "height": 960,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-768.jpg",
+          "width": 768,
+          "height": 960,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-1200.avif",
+          "width": 1200,
+          "height": 1500,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-1200.webp",
+          "width": 1200,
+          "height": 1500,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-1200.jpg",
+          "width": 1200,
+          "height": 1500,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-1600.avif",
+          "width": 1600,
+          "height": 2000,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-1600.webp",
+          "width": 1600,
+          "height": 2000,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-1600.jpg",
+          "width": 1600,
+          "height": 2000,
+          "format": "jpeg"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-2200.avif",
+          "width": 2200,
+          "height": 2750,
+          "format": "avif"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-2200.webp",
+          "width": 2200,
+          "height": 2750,
+          "format": "webp"
+        },
+        {
+          "src": "/media/generated/general/zimm-los-cabos-4x5-6-2200.jpg",
+          "width": 2200,
+          "height": 2750,
+          "format": "jpeg"
+        }
+      ]
+    }
+  }
+}
