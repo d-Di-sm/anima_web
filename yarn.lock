@@ -703,6 +703,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@fontsource/cardo@npm:^5.3.0":
+  version: 5.3.0
+  resolution: "@fontsource/cardo@npm:5.3.0"
+  checksum: 10c0/febf7e5f6ae00722041aa2a7f21587bc6e036bb70fa8dd2323f20cb601bb9d8508e4078e3f10de020bddacb050ce06c8b4c2537c5ba61625aed4d025b25361ac
+  languageName: node
+  linkType: hard
+
 "@humanfs/core@npm:^0.19.2":
   version: 0.19.2
   resolution: "@humanfs/core@npm:0.19.2"
@@ -1686,6 +1693,7 @@ __metadata:
     "@eslint/js": "npm:^9.27.0"
     "@fontsource-variable/fraunces": "npm:^5.2.5"
     "@fontsource-variable/inter": "npm:^5.2.5"
+    "@fontsource/cardo": "npm:^5.3.0"
     "@tailwindcss/vite": "npm:^4.1.7"
     "@tanstack/react-query": "npm:^5.79.0"
     "@types/node": "npm:^24.0.0"

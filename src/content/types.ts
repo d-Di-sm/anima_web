@@ -56,6 +56,8 @@ export interface PageContent {
   /** Procedencia del copy de tagline/intro. */
   provenance: CopyProvenance
   intro: string[]
+  /** Frase de pausa editorial (pliego casi vacío tras el hero). */
+  quote?: { text: string; provenance: CopyProvenance }
   hero?: ImageRef
 }
 

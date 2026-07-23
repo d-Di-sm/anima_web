@@ -40,9 +40,28 @@ export function useScrollTriggerSync(lenis: Lenis | null): void {
     if (!lenis) return
     const update = () => ScrollTrigger.update()
     lenis.on('scroll', update)
-    ScrollTrigger.refresh()
+
+    // Recalcula las posiciones de los triggers cuando el layout se asienta.
+    // Clave en la PRIMERA carga: la tipografía (Cardo) llega de forma
+    // asíncrona y su reflow cambia la altura de los títulos grandes, corriendo
+    // el documento. Sin este refresh los triggers quedan con posiciones
+    // obsoletas y el scrub se ve "trabado" (congelado fuera de rango).
+    // Las imágenes no desplazan (reservan su espacio vía width/height).
+    const refresh = () => ScrollTrigger.refresh()
+    refresh()
+    let cancelled = false
+    // rAF tras fonts.ready: garantiza leer el layout ya reflowed con Cardo.
+    document.fonts?.ready.then(() => {
+      requestAnimationFrame(() => {
+        if (!cancelled) refresh()
+      })
+    })
+    window.addEventListener('load', refresh)
+
     return () => {
+      cancelled = true
       lenis.off('scroll', update)
+      window.removeEventListener('load', refresh)
     }
   }, [lenis])
 }

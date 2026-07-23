@@ -5,6 +5,7 @@ import type { Program } from '../../content/types'
 import { track } from '../../lib/analytics'
 import { fadeUp, stagger } from '../../motion/presets'
 import { VIEWPORT_ONCE } from '../../motion/tokens'
+import { SubBrandMark } from '../brand/SubBrandMark'
 import { LinkCTA } from '../primitives/LinkCTA'
 import { ResponsivePicture } from '../primitives/ResponsivePicture'
 import { Text } from '../primitives/Text'
@@ -52,31 +53,56 @@ export function ProgrammingStrip({ programs }: ProgrammingStripProps) {
   }
 
   return (
-    <section className="py-section">
+    <section className="pb-section">
+      {/* Cabecera como aplicación de la submarca Community (BG pp.15-16):
+          campo olive, símbolo como sello, frase oficial, línea secundaria itálica. */}
       <m.div
-        className="flex items-end justify-between px-(--spacing-gutter)"
+        className="relative overflow-hidden bg-olive px-(--spacing-gutter) py-24 text-center text-ivory md:py-32"
+        initial="hidden"
+        whileInView="visible"
+        viewport={VIEWPORT_ONCE}
+        variants={stagger(0, 0.14)}
+      >
+        {/* Sello como marca de agua gigante, tono sobre tono (dirección v2). */}
+        <SubBrandMark
+          type="community"
+          size={520}
+          tone="ink"
+          placement="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
+          className="pointer-events-none max-h-[52svh] opacity-[0.14]"
+        />
+        <m.div variants={fadeUp} className="relative">
+          <span className="font-sans text-[0.625rem] font-medium uppercase tracking-[0.3em] text-ivory/90">
+            Community & Programming
+          </span>
+        </m.div>
+        <m.div variants={fadeUp} className="relative">
+          {/* Frase oficial de la submarca Community (BG p.16). */}
+          <Text as="h2" variant="title" className="mx-auto mt-12 max-w-2xl">
+            A <em className="italic">crossroad</em> of local, global, neighbors & friends
+          </Text>
+        </m.div>
+        <m.div variants={fadeUp} className="relative">
+          {/* Línea secundaria oficial (MT p.18). */}
+          <Text variant="subtitle" className="mt-4 !text-ivory/85">
+            People attract people.
+          </Text>
+        </m.div>
+      </m.div>
+
+      <m.div
+        className="mt-16 flex items-end justify-between px-(--spacing-gutter)"
         initial="hidden"
         whileInView="visible"
         viewport={VIEWPORT_ONCE}
         variants={stagger(0, 0.1)}
       >
-        <div>
-          <m.div variants={fadeUp}>
-            <Text variant="eyebrow">Community & Programming</Text>
-          </m.div>
-          <m.div variants={fadeUp}>
-            {/* Copy oficial (MT p.18). */}
-            <Text as="h2" variant="title" className="mt-6">
-              People attract people.
-            </Text>
-          </m.div>
-          <m.div variants={fadeUp}>
-            <Text variant="lead" className="mt-4 max-w-lg text-content-muted">
-              Rituales semanales, mercado orgánico y noches de plaza: la programación acompaña la vida diaria del
-              Village.
-            </Text>
-          </m.div>
-        </div>
+        <m.div variants={fadeUp}>
+          <Text variant="lead" className="max-w-lg text-content-muted">
+            Rituales semanales, mercado orgánico y noches de plaza: la programación acompaña la vida diaria del
+            Village.
+          </Text>
+        </m.div>
         <m.div variants={fadeUp} className="hidden items-center gap-6 md:flex">
           <LinkCTA to="/programming">Ver calendario</LinkCTA>
           <div className="flex gap-2" role="group" aria-label="Desplazar programación">
@@ -104,7 +130,7 @@ export function ProgrammingStrip({ programs }: ProgrammingStripProps) {
 
       <div
         ref={scrollerRef}
-        className="mt-16 flex snap-x snap-mandatory gap-6 overflow-x-auto px-(--spacing-gutter) pb-6 scroll-pl-(--spacing-gutter) [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto px-(--spacing-gutter) pb-6 scroll-pl-(--spacing-gutter) [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         tabIndex={0}
         role="region"
         aria-label="Programación del Village — desplázate horizontalmente"

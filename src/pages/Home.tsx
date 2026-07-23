@@ -1,7 +1,9 @@
 import { buildDestinationJsonLd, Seo } from '../lib/seo'
 import { DiscoverBlocks } from '../components/sections/DiscoverBlocks'
+import { EditorialQuote } from '../components/editorial/EditorialQuote'
 import { EditorialIntro } from '../components/sections/EditorialIntro'
 import { HeroCinematic } from '../components/sections/HeroCinematic'
+import { WorldRibbon } from '../components/sections/WorldRibbon'
 import { JournalFeed } from '../components/sections/JournalFeed'
 import { ProgrammingStrip } from '../components/sections/ProgrammingStrip'
 import { VisitPreview } from '../components/sections/VisitPreview'
@@ -59,9 +61,11 @@ export default function Home() {
           image={settings.heroImage}
           ctaLabel="Discover"
           ctaTo="/discover"
-          nextSectionId="intro"
+          nextSectionId="pausa"
         />
       )}
+
+      {homePage?.quote && <EditorialQuote id="pausa" quote={homePage.quote.text} />}
 
       {homePage && (
         <EditorialIntro
@@ -72,6 +76,9 @@ export default function Home() {
           image={homePage.hero}
         />
       )}
+
+      {/* PROTOTIPO idea ①: índice cinético de mundos, scrubbed por scroll. */}
+      <WorldRibbon />
 
       {discoverPages.length > 0 && <DiscoverBlocks pages={discoverPages} />}
 

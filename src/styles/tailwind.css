@@ -41,11 +41,10 @@
   /* Rol claro sobre superficies oscuras / fotografía (extensión ivory). */
   --color-ivory: #f4efe7;
 
-  /* Tipografía PROVISIONAL:
-     "temporary editorial display typeface — pending official brand typography".
-     La sección tipográfica del manual no fue entregada; Fraunces NO es la
-     tipografía oficial. Centralizada aquí para swap inmediato. */
-  --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  /* Tipografía OFICIAL (BG p.23-24): "Cardo is our primary typeface" —
+     Regular/Italic/Bold, open source (SIL OFL), self-hosted vía Fontsource.
+     Inter queda para UI/navegación/metadata. El wordmark NO se recrea con Cardo. */
+  --font-display: 'Cardo', Georgia, 'Times New Roman', serif;
   --font-sans: 'Inter Variable', system-ui, -apple-system, sans-serif;
 
   /* Única curva de easing de marca (expo-out suave). */

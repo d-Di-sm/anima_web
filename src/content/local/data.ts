@@ -53,6 +53,11 @@ export const pages: PageContent[] = [
       'Más que un centro comercial, Ánima es un Village al aire libre en Cabo del Sol: un lugar para reunirse, explorar y volver, arraigado en la naturaleza y la comunidad.',
       'Cerca de ochenta espacios de retail, gastronomía, arte, wellness y momentos cotidianos, pensados para recorrerse a tu propio ritmo.',
     ],
+    // Frase textual del espécimen tipográfico oficial (BG p.23).
+    quote: {
+      text: 'The space between heaven and earth, night and day, man and nature, land and sea.',
+      provenance: 'official-copy',
+    },
     hero: {
       imageId: 'general/animavillage-virroylola-0002',
       alt: 'Luna sobre los volúmenes de piedra y ladrillo de Ánima a la hora azul',

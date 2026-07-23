@@ -10,10 +10,7 @@ import { useSectionTheme } from '../../motion/useSectionTheme'
 
 /**
  * Navegación aprobada (auditoría de marca §C1, opción A): 8 destinos.
- * Architecture salió del navbar (presencia editorial en Discover/Journal/Nature);
- * Community es transversal (Programación/Journal) y el modelo de contenido
- * permite convertirlo en sección propia sin refactor. Journal vive en el menú
- * móvil, el home y el footer. Etiquetas en el idioma del prototipo; i18n Fase 3.
+ * Journal vive en el menú móvil, el home y el footer. i18n en Fase 3.
  */
 const NAV_ITEMS = [
   { to: '/discover', label: 'Discover' },
@@ -26,27 +23,30 @@ const NAV_ITEMS = [
   { to: '/visit', label: 'Visit' },
 ]
 
+/** Umbral de materialización (dirección de arte v2: 80–120 px). */
+const SOLID_AT = 96
+
 /**
- * Navbar scroll-aware: transparente sobre heros (texto claro u oscuro según
- * la sección), se materializa con blur al hacer scroll, se oculta al bajar y
- * reaparece al subir. El menú móvil bloquea el scroll y es accesible.
+ * Navbar permanente de tres estados (dirección de arte v2):
+ *  1. Sobre el hero, arriba: completamente transparente, texto claro.
+ *  2. Al superar ~96 px: marfil + blur ligero + hairline + altura reducida,
+ *     tinta café. Transición suave.
+ *  3. SIEMPRE visible — nunca se oculta; al volver arriba recupera la
+ *     transparencia de forma natural.
  */
 export function Navbar() {
-  const { direction, y } = useScrollDirection()
+  const { y } = useScrollDirection()
   const sectionTheme = useSectionTheme()
   const [menuOpen, setMenuOpen] = useState(false)
   const { pathname } = useLocation()
   const lenis = useLenis()
   const menuButtonRef = useRef<HTMLButtonElement>(null)
 
-  const solid = y > 24
-  const hidden = !menuOpen && direction === 'down' && y > 480
-  const lightText = !solid && sectionTheme === 'dark'
+  const solid = y > SOLID_AT
+  const lightText = !solid && sectionTheme === 'dark' && !menuOpen
 
-  // Cierra el menú al navegar.
   useEffect(() => setMenuOpen(false), [pathname])
 
-  // Bloqueo de scroll + Escape mientras el menú móvil está abierto.
   useEffect(() => {
     if (!menuOpen) return
     lenis?.stop()
@@ -68,19 +68,20 @@ export function Navbar() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-[transform,background-color,color,border-color] duration-500 ease-(--ease-brand) ${
-          hidden ? '-translate-y-full' : 'translate-y-0'
-        } ${
+        className={`fixed inset-x-0 top-0 z-50 transition-[background-color,color,border-color,backdrop-filter] duration-700 ease-(--ease-brand) ${
           solid && !menuOpen
-            ? 'border-b border-hairline bg-surface/80 text-content backdrop-blur-md'
-            : lightText && !menuOpen
-              ? 'text-ivory'
-              : 'text-content'
+            ? 'border-b border-hairline bg-surface/85 text-content backdrop-blur-[6px]'
+            : `border-b border-transparent bg-transparent ${lightText ? 'text-ivory' : 'text-content'}`
         }`}
       >
-        <nav className="flex items-center justify-between px-(--spacing-gutter) py-5" aria-label="Principal">
+        <nav
+          aria-label="Principal"
+          className={`flex items-center justify-between px-(--spacing-gutter) transition-[padding] duration-700 ease-(--ease-brand) ${
+            solid ? 'py-3' : 'py-6'
+          }`}
+        >
           <Link to="/" aria-label="Ánima Village — inicio" className="-m-2">
-            <BrandLogo variant="wordmark" height={17} />
+            <BrandLogo variant="wordmark" height={16} />
           </Link>
           <ul className="hidden items-center gap-7 lg:flex">
             {NAV_ITEMS.map((item) => (
@@ -90,7 +91,7 @@ export function Navbar() {
                   onClick={() => track('nav_click', { destination: item.to })}
                   className={({ isActive }) =>
                     `group/nav relative pb-1 font-sans text-[0.6875rem] font-medium uppercase tracking-[0.24em] transition-opacity duration-300 hover:opacity-100 focus-visible:opacity-100 ${
-                      isActive ? 'opacity-100' : 'opacity-70'
+                      isActive ? 'opacity-100' : 'opacity-75'
                     }`
                   }
                 >
@@ -158,7 +159,7 @@ export function Navbar() {
               ))}
             </ul>
             <p className="mt-12 font-sans text-[0.6875rem] uppercase tracking-[0.3em] text-content-muted">
-              Los Cabos · Baja California Sur
+              Cabo del Sol · Los Cabos
             </p>
           </m.div>
         )}
