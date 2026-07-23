@@ -1,71 +1,121 @@
-import { AnimatePresence, motion } from 'framer-motion'
-import { useEffect, useState } from 'react'
+import { AnimatePresence, m } from 'framer-motion'
+import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
+import { useLenis } from '../../app/providers/SmoothScrollProvider'
+import { track } from '../../lib/analytics'
+import { DUR, EASE } from '../../motion/tokens'
+import { BrandLogo } from '../primitives/BrandLogo'
+import { useScrollDirection } from '../../motion/useScrollDirection'
+import { useSectionTheme } from '../../motion/useSectionTheme'
 
-/** Máximo 8 opciones. Journal vive en el menú móvil, el home y el footer. */
+/**
+ * Navegación aprobada (auditoría de marca §C1, opción A): 8 destinos.
+ * Architecture salió del navbar (presencia editorial en Discover/Journal/Nature);
+ * Community es transversal (Programación/Journal) y el modelo de contenido
+ * permite convertirlo en sección propia sin refactor. Journal vive en el menú
+ * móvil, el home y el footer. Etiquetas en el idioma del prototipo; i18n Fase 3.
+ */
 const NAV_ITEMS = [
   { to: '/discover', label: 'Discover' },
   { to: '/retail', label: 'Retail' },
   { to: '/dining', label: 'Dining' },
-  { to: '/architecture', label: 'Architecture' },
-  { to: '/art', label: 'Art' },
+  { to: '/art', label: 'Art & Culture' },
   { to: '/wellness', label: 'Wellness' },
-  { to: '/events', label: 'Events' },
+  { to: '/nature', label: 'Nature' },
+  { to: '/programming', label: 'Programming' },
   { to: '/visit', label: 'Visit' },
 ]
 
 /**
- * Navbar transparente y scroll-aware: invisible sobre el hero (texto en
- * mix-blend-difference), se materializa con blur y hairline al hacer scroll.
+ * Navbar scroll-aware: transparente sobre heros (texto claro u oscuro según
+ * la sección), se materializa con blur al hacer scroll, se oculta al bajar y
+ * reaparece al subir. El menú móvil bloquea el scroll y es accesible.
  */
 export function Navbar() {
-  const [scrolled, setScrolled] = useState(false)
+  const { direction, y } = useScrollDirection()
+  const sectionTheme = useSectionTheme()
   const [menuOpen, setMenuOpen] = useState(false)
   const { pathname } = useLocation()
+  const lenis = useLenis()
+  const menuButtonRef = useRef<HTMLButtonElement>(null)
 
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24)
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [])
+  const solid = y > 24
+  const hidden = !menuOpen && direction === 'down' && y > 480
+  const lightText = !solid && sectionTheme === 'dark'
 
+  // Cierra el menú al navegar.
   useEffect(() => setMenuOpen(false), [pathname])
+
+  // Bloqueo de scroll + Escape mientras el menú móvil está abierto.
+  useEffect(() => {
+    if (!menuOpen) return
+    lenis?.stop()
+    document.documentElement.style.overflow = 'hidden'
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setMenuOpen(false)
+        menuButtonRef.current?.focus()
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => {
+      lenis?.start()
+      document.documentElement.style.overflow = ''
+      window.removeEventListener('keydown', onKey)
+    }
+  }, [menuOpen, lenis])
 
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ease-(--ease-brand) ${
-          scrolled && !menuOpen
+        className={`fixed inset-x-0 top-0 z-50 transition-[transform,background-color,color,border-color] duration-500 ease-(--ease-brand) ${
+          hidden ? '-translate-y-full' : 'translate-y-0'
+        } ${
+          solid && !menuOpen
             ? 'border-b border-hairline bg-surface/80 text-content backdrop-blur-md'
-            : 'mix-blend-difference text-white'
+            : lightText && !menuOpen
+              ? 'text-ivory'
+              : 'text-content'
         }`}
       >
         <nav className="flex items-center justify-between px-(--spacing-gutter) py-5" aria-label="Principal">
-          <Link to="/" className="font-display text-xl tracking-[0.18em]">
-            ÁNIMA
+          <Link to="/" aria-label="Ánima Village — inicio" className="-m-2">
+            <BrandLogo variant="wordmark" height={17} />
           </Link>
           <ul className="hidden items-center gap-7 lg:flex">
             {NAV_ITEMS.map((item) => (
               <li key={item.to}>
                 <NavLink
                   to={item.to}
+                  onClick={() => track('nav_click', { destination: item.to })}
                   className={({ isActive }) =>
-                    `font-sans text-[0.6875rem] font-medium uppercase tracking-[0.24em] transition-opacity duration-300 hover:opacity-100 ${
+                    `group/nav relative pb-1 font-sans text-[0.6875rem] font-medium uppercase tracking-[0.24em] transition-opacity duration-300 hover:opacity-100 focus-visible:opacity-100 ${
                       isActive ? 'opacity-100' : 'opacity-70'
                     }`
                   }
                 >
-                  {item.label}
+                  {({ isActive }) => (
+                    <>
+                      {item.label}
+                      <span
+                        aria-hidden
+                        className={`absolute bottom-0 left-0 h-px w-full origin-left bg-current transition-transform duration-500 ease-(--ease-brand) ${
+                          isActive ? 'scale-x-100' : 'scale-x-0 group-hover/nav:scale-x-100'
+                        }`}
+                      />
+                    </>
+                  )}
                 </NavLink>
               </li>
             ))}
           </ul>
           <button
+            ref={menuButtonRef}
             type="button"
             onClick={() => setMenuOpen((open) => !open)}
-            className="font-sans text-[0.6875rem] font-medium uppercase tracking-[0.24em] lg:hidden"
+            className="-m-3 p-3 font-sans text-[0.6875rem] font-medium uppercase tracking-[0.24em] lg:hidden"
             aria-expanded={menuOpen}
+            aria-controls="mobile-menu"
           >
             {menuOpen ? 'Cerrar' : 'Menú'}
           </button>
@@ -74,28 +124,43 @@ export function Navbar() {
 
       <AnimatePresence>
         {menuOpen && (
-          <motion.div
+          <m.div
+            id="mobile-menu"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Navegación"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed inset-0 z-40 flex flex-col justify-center bg-surface px-(--spacing-gutter) lg:hidden"
+            transition={{ duration: DUR.fast, ease: EASE }}
+            className="fixed inset-0 z-40 flex flex-col justify-center overflow-y-auto bg-surface px-(--spacing-gutter) py-24 lg:hidden"
           >
-            <ul className="space-y-2">
+            <ul className="space-y-1">
               {[...NAV_ITEMS, { to: '/journal', label: 'Journal' }].map((item, index) => (
-                <motion.li
+                <m.li
                   key={item.to}
                   initial={{ opacity: 0, y: 16 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: 0.05 * index, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: DUR.base, delay: 0.04 * index, ease: EASE }}
                 >
-                  <NavLink to={item.to} className="font-display text-4xl leading-[1.25] text-content">
+                  <NavLink
+                    to={item.to}
+                    onClick={() => track('nav_click', { destination: item.to, context: 'mobile' })}
+                    className={({ isActive }) =>
+                      `inline-block py-2 font-display text-4xl leading-tight text-content ${
+                        isActive ? '' : 'opacity-70'
+                      }`
+                    }
+                  >
                     {item.label}
                   </NavLink>
-                </motion.li>
+                </m.li>
               ))}
             </ul>
-          </motion.div>
+            <p className="mt-12 font-sans text-[0.6875rem] uppercase tracking-[0.3em] text-content-muted">
+              Los Cabos · Baja California Sur
+            </p>
+          </m.div>
         )}
       </AnimatePresence>
     </>

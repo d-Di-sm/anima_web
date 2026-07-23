@@ -34,6 +34,19 @@ imágenes a bloques neutros (útil en CI).
 
 Ver [IMAGES.md](IMAGES.md) para el detalle del pipeline.
 
+## Sistema de marca (Fase 1)
+
+- Identidad regida por los documentos oficiales — auditoría y reglas en
+  [BRAND-AUDIT.md](BRAND-AUDIT.md); tokens oficiales en `src/styles/tailwind.css`.
+- El logo se renderiza SOLO vía `<BrandLogo />` (placeholder marcado).
+  **Official vector logo required before production release** — faltantes en
+  [PRODUCTION-ASSET-REGISTER.md](PRODUCTION-ASSET-REGISTER.md).
+- Directorio de marcas con estados de verificación:
+  [BRAND-DIRECTORY-VERIFICATION.md](BRAND-DIRECTORY-VERIFICATION.md); la UI
+  nunca muestra registros `unverified` ni pop-ups fuera de vigencia.
+- Todo dato temporal lleva `SourceMeta` y todo copy lleva procedencia
+  (`official-copy` / `editorial-proposal`) en `src/content/`.
+
 ## Arquitectura (resumen operativo)
 
 - `src/content/` — capa de contenido. La UI solo conoce la interfaz

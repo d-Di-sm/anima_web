@@ -2,8 +2,19 @@ import { Seo } from '../lib/seo'
 import { AnimatedDivider } from '../components/primitives/AnimatedDivider'
 import { ResponsivePicture } from '../components/primitives/ResponsivePicture'
 import { Text } from '../components/primitives/Text'
+import { BrandDirectory } from '../components/sections/BrandDirectory'
+import { FeaturedExperiences } from '../components/sections/FeaturedExperiences'
 import { VisitPreview } from '../components/sections/VisitPreview'
-import { useArticles, useEvents, usePage, useVenues, useVisitInfo } from '../content/hooks'
+import {
+  useArticles,
+  useBrands,
+  useExperiences,
+  useMapPoints,
+  usePage,
+  usePrograms,
+  useVenues,
+  useVisitInfo,
+} from '../content/hooks'
 import type { PageId, VenueType } from '../content/types'
 
 const VENUE_TYPE_BY_PAGE: Partial<Record<PageId, VenueType>> = {
@@ -13,29 +24,39 @@ const VENUE_TYPE_BY_PAGE: Partial<Record<PageId, VenueType>> = {
 }
 
 /**
- * Página estructural de cada mundo (Fase 0): hero editorial + intro + listado.
- * En Fase 2 evoluciona al sistema completo (hero → intro → listado editorial →
- * detalle → relacionados) con sus animaciones.
+ * Página estructural de cada mundo: hero editorial + intro + contenido según
+ * el mundo (directorio, programación, artículos, experiencias). En Fase 2
+ * evoluciona al sistema completo con detalle y relacionados.
  */
 export default function World({ pageId }: { pageId: PageId }) {
   const { data: page } = usePage(pageId)
   const venueType = VENUE_TYPE_BY_PAGE[pageId]
   const { data: venues } = useVenues(venueType)
-  const { data: events } = useEvents()
+  const { data: brands } = useBrands()
+  const { data: programs } = usePrograms()
   const { data: articles } = useArticles()
+  const { data: experiences } = useExperiences()
   const { data: visitInfo } = useVisitInfo()
+  const { data: mapPoints } = useMapPoints()
 
   if (!page) return <div className="min-h-svh" />
 
   const showVenues = venueType && venues && venues.length > 0
-  const showEvents = pageId === 'events' && events
+  const showDirectory = pageId === 'retail' && brands
+  const showPrograms = (pageId === 'events' || pageId === 'wellness') && programs
   const showArticles = pageId === 'journal' && articles
+  const showExperiences = pageId === 'discover' && experiences
+
+  const visiblePrograms =
+    pageId === 'wellness'
+      ? programs?.filter((p) => ['yoga', 'tai-chi', 'breathwork', 'sound-healing'].includes(p.slug))
+      : programs
 
   return (
     <>
-      <Seo title={page.title} description={page.tagline} />
+      <Seo title={page.title} description={page.tagline} path={`/${page.id === 'events' ? 'programming' : page.id}`} imageId={page.hero?.imageId} />
 
-      <section className="relative flex h-[80svh] items-end overflow-hidden">
+      <section data-nav-theme="dark" className="relative flex h-[80svh] items-end overflow-hidden">
         {page.hero && (
           <ResponsivePicture
             image={page.hero.imageId}
@@ -46,9 +67,9 @@ export default function World({ pageId }: { pageId: PageId }) {
           />
         )}
         <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink/60 via-ink/10 to-transparent" />
-        <div className="relative px-(--spacing-gutter) pb-14 text-bone">
-          <Text variant="eyebrow" className="!text-bone/70">
-            Ánima
+        <div className="relative px-(--spacing-gutter) pb-14 text-ivory">
+          <Text variant="eyebrow" className="!text-ivory/70">
+            Ánima Village
           </Text>
           <Text as="h1" variant="display" className="mt-3">
             {page.title}
@@ -106,25 +127,48 @@ export default function World({ pageId }: { pageId: PageId }) {
         </section>
       )}
 
-      {showEvents && (
+      {showDirectory && <BrandDirectory brands={brands} />}
+
+      {showPrograms && visiblePrograms && (
         <section className="px-(--spacing-gutter) pb-section">
-          {events.map((event) => (
-            <article key={event.id} className="border-t border-hairline py-12 last:border-b">
-              <div className="grid items-center gap-8 md:grid-cols-12">
-                <Text variant="eyebrow" className="md:col-span-2">
-                  {new Date(event.dateStart).toLocaleDateString('es-MX', { day: 'numeric', month: 'long' })}
+          {visiblePrograms.map((program) => (
+            <article key={program.id} className="border-t border-hairline py-10 last:border-b">
+              <div className="grid items-baseline gap-6 md:grid-cols-12">
+                <Text variant="eyebrow" className="md:col-span-3">
+                  {program.schedule}
                 </Text>
-                <Text as="h3" variant="heading" className="md:col-span-5">
-                  {event.title}
-                </Text>
+                <div className="md:col-span-5">
+                  <Text as="h3" variant="heading">
+                    {program.title}
+                  </Text>
+                  {program.location && (
+                    <Text variant="caption" className="mt-2">
+                      {program.location}
+                    </Text>
+                  )}
+                </div>
                 <Text variant="caption" className="md:col-span-4 md:col-start-9">
-                  {event.tagline}
+                  {program.tagline}
                 </Text>
               </div>
             </article>
           ))}
+          <Text variant="caption" className="mt-10 max-w-md">
+            Registro y detalles en{' '}
+            <a
+              href="https://www.instagram.com/animavillagecabo"
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-4 hover:text-content"
+            >
+              @animavillagecabo
+            </a>
+            .
+          </Text>
         </section>
       )}
+
+      {showExperiences && <FeaturedExperiences experiences={experiences.filter((e) => e.featured)} />}
 
       {showArticles && (
         <section className="px-(--spacing-gutter) pb-section">
@@ -154,7 +198,7 @@ export default function World({ pageId }: { pageId: PageId }) {
         </section>
       )}
 
-      {pageId === 'visit' && visitInfo && <VisitPreview visitInfo={visitInfo} />}
+      {pageId === 'visit' && visitInfo && <VisitPreview visitInfo={visitInfo} mapPoints={mapPoints} />}
     </>
   )
 }

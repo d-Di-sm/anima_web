@@ -12,12 +12,15 @@ const WORLD_ROUTES: { path: string; pageId: PageId }[] = [
   { path: 'discover', pageId: 'discover' },
   { path: 'retail', pageId: 'retail' },
   { path: 'dining', pageId: 'dining' },
-  { path: 'architecture', pageId: 'architecture' },
   { path: 'art', pageId: 'art' },
   { path: 'wellness', pageId: 'wellness' },
-  { path: 'events', pageId: 'events' },
+  { path: 'nature', pageId: 'nature' },
+  { path: 'programming', pageId: 'events' },
+  { path: 'events', pageId: 'events' }, // alias del path anterior
   { path: 'journal', pageId: 'journal' },
   { path: 'visit', pageId: 'visit' },
+  // Fuera del navbar, con presencia editorial (auditoría §C1):
+  { path: 'architecture', pageId: 'architecture' },
 ]
 
 export function AppRoutes() {

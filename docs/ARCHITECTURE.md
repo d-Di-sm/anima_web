@@ -1,5 +1,13 @@
-# ÁNIMA LOS CABOS — Dirección Creativa & Arquitectura Digital
-**Versión 1.0 — Julio 2026 — Pendiente de aprobación**
+# ÁNIMA VILLAGE — Dirección Creativa & Arquitectura Digital
+**Versión 1.1 — Julio 2026 — Aprobada**
+
+> **Nota de vigencia (22 jul 2026):** tras recibir los documentos oficiales de marca,
+> quedaron SUPERSEDIDOS los apartados de este documento sobre: paleta (§6 — ahora
+> los 6 Pantones oficiales, ver BRAND-AUDIT.md §11), tipografía (§6 — Fraunces es
+> *temporary editorial display typeface — pending official brand typography*),
+> navegación (§2 — ver PHASE-1-REPORT.md: Architecture salió del navbar; entraron
+> Nature y Programming), dark mode (retirado como feature visible) y el copy de
+> ejemplo. La arquitectura técnica (providers, pipeline, motion, rutas) sigue vigente.
 
 ---
 

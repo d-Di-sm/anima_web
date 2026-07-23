@@ -1,4 +1,5 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import { LazyMotion, MotionConfig, domAnimation } from 'framer-motion'
 import { BrowserRouter } from 'react-router'
 import { localContentProvider } from '../content/local'
 import { ContentContextProvider } from './providers/ContentContext'
@@ -17,11 +18,17 @@ export function App() {
     <ThemeProvider>
       <QueryClientProvider client={queryClient}>
         <ContentContextProvider provider={localContentProvider}>
-          <BrowserRouter>
-            <SmoothScrollProvider>
-              <AppRoutes />
-            </SmoothScrollProvider>
-          </BrowserRouter>
+          {/* LazyMotion strict + m.*: solo carga el subconjunto domAnimation.
+              MotionConfig reducedMotion="user" cubre el lado Framer de a11y. */}
+          <LazyMotion features={domAnimation} strict>
+            <MotionConfig reducedMotion="user">
+              <BrowserRouter>
+                <SmoothScrollProvider>
+                  <AppRoutes />
+                </SmoothScrollProvider>
+              </BrowserRouter>
+            </MotionConfig>
+          </LazyMotion>
         </ContentContextProvider>
       </QueryClientProvider>
     </ThemeProvider>

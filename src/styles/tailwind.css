@@ -1,53 +1,70 @@
 @import 'tailwindcss';
 
-/* Dark mode por atributo — preparado desde Fase 0, se activa en fases posteriores. */
-@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
-
-/* ── Tokens semánticos por tema ──────────────────────────── */
+/*
+ * ÁNIMA VILLAGE — Design tokens oficiales
+ * Paleta: Brand Guidelines p.19 (6 Pantones). Nunca alterar los valores base.
+ * `ivory` (#F4EFE7) es EXTENSIÓN DIGITAL aprobada — muestreada del fondo del
+ * propio manual (BG p.2) — NO un séptimo color oficial; sujeta a sustitución
+ * si el cliente entrega una especificación distinta.
+ * Combinaciones WCAG y usos: docs/proposals/brand-tokens.css.
+ */
 :root {
-  --surface: #f5f1ea; /* hueso — nunca blanco puro */
-  --surface-strong: #ece6da;
-  --content: #1a1815; /* tinta cálida — nunca negro puro */
-  --content-muted: #8a8378;
-  --hairline: rgba(26, 24, 21, 0.16);
+  /* Paleta oficial (BG p.19) */
+  --anima-7554: #4b3d2a; /* 01 · ink — café profundo */
+  --anima-7612: #ca9a8e; /* 02 · clay — arcilla rosada */
+  --anima-wg2: #d1c1a8; /* 03 · sand — arena (HEX impreso; RGB del manual difiere, ver auditoría) */
+  --anima-7498: #626a56; /* 04 · olive — olivo */
+  --anima-5507: #9db0ac; /* 05 · sage — salvia */
+  --anima-7562: #bd9b60; /* 06 · ochre — ocre */
+
+  /* Extensiones digitales (aprobadas como auxiliares) */
+  --anima-ivory: #f4efe7;
+  --anima-ivory-strong: #ece5d8;
+
+  /* Roles semánticos — los componentes solo consumen estos roles */
+  --surface: var(--anima-ivory);
+  --surface-strong: var(--anima-ivory-strong);
+  --surface-inverse: var(--anima-7554); /* única superficie oscura avalada (BG p.20) */
+  --content: var(--anima-7554);
+  --content-muted: color-mix(in srgb, var(--anima-7554) 62%, var(--anima-ivory));
+  --hairline: color-mix(in srgb, var(--anima-7554) 18%, transparent);
+  --focus: var(--anima-7498);
 }
 
-/* "Modo atardecer": cálido, no un dark gris genérico. */
-[data-theme='dark'] {
-  --surface: #14120f;
-  --surface-strong: #1e1b16;
-  --content: #ede7dc;
-  --content-muted: #a49c8d;
-  --hairline: rgba(237, 231, 220, 0.18);
-}
-
-/* ── Design tokens de marca ──────────────────────────────── */
 @theme {
-  --color-bone: #f5f1ea;
-  --color-ink: #1a1815;
-  --color-sand: #cbb99a;
-  --color-stone: #8a8378;
-  --color-sea: #27414a;
-  --color-dusk: #b0623c;
+  --color-ink: #4b3d2a;
+  --color-clay: #ca9a8e;
+  --color-sand: #d1c1a8;
+  --color-olive: #626a56;
+  --color-sage: #9db0ac;
+  --color-ochre: #bd9b60;
+  /* Rol claro sobre superficies oscuras / fotografía (extensión ivory). */
+  --color-ivory: #f4efe7;
 
+  /* Tipografía PROVISIONAL:
+     "temporary editorial display typeface — pending official brand typography".
+     La sección tipográfica del manual no fue entregada; Fraunces NO es la
+     tipografía oficial. Centralizada aquí para swap inmediato. */
   --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
   --font-sans: 'Inter Variable', system-ui, -apple-system, sans-serif;
 
   /* Única curva de easing de marca (expo-out suave). */
   --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
 
-  /* Respiración entre secciones: 20–30vh según viewport. */
+  /* Respiración entre secciones: el silencio es parte de la identidad. */
   --spacing-section: clamp(7rem, 22vh, 15rem);
   --spacing-gutter: clamp(1.25rem, 4vw, 4rem);
 }
 
-/* Colores semánticos que responden al tema. */
+/* Roles semánticos que consumen los componentes. */
 @theme inline {
   --color-surface: var(--surface);
   --color-surface-strong: var(--surface-strong);
+  --color-surface-inverse: var(--surface-inverse);
   --color-content: var(--content);
   --color-content-muted: var(--content-muted);
   --color-hairline: var(--hairline);
+  --color-focus: var(--focus);
 }
 
 @layer base {
@@ -61,6 +78,10 @@
   ::selection {
     background: var(--color-sand);
     color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 3px;
   }
   @media (prefers-reduced-motion: reduce) {
     *,

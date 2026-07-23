@@ -27,9 +27,14 @@ export function useExperiences() {
   return useQuery({ queryKey: ['experiences'], queryFn: () => content.getExperiences() })
 }
 
-export function useEvents() {
+export function usePrograms() {
   const content = useContent()
-  return useQuery({ queryKey: ['events'], queryFn: () => content.getEvents() })
+  return useQuery({ queryKey: ['programs'], queryFn: () => content.getPrograms() })
+}
+
+export function useBrands() {
+  const content = useContent()
+  return useQuery({ queryKey: ['brands'], queryFn: () => content.getBrands() })
 }
 
 export function useArticles() {
@@ -40,4 +45,9 @@ export function useArticles() {
 export function useVisitInfo() {
   const content = useContent()
   return useQuery({ queryKey: ['visitInfo'], queryFn: () => content.getVisitInfo() })
+}
+
+export function useMapPoints() {
+  const content = useContent()
+  return useQuery({ queryKey: ['mapPoints'], queryFn: () => content.getMapPoints() })
 }

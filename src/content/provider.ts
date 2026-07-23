@@ -1,9 +1,11 @@
 import type {
   Article,
-  EventItem,
+  Brand,
   Experience,
+  MapPoint,
   PageContent,
   PageId,
+  Program,
   SiteSettings,
   Venue,
   VenueType,
@@ -21,9 +23,13 @@ export interface ContentProvider {
   getSiteSettings(): Promise<SiteSettings>
   getPages(): Promise<PageContent[]>
   getPage(id: PageId): Promise<PageContent | null>
+  /** Directorio completo de marcas (incluye `unverified` — la UI pública debe filtrar). */
+  getBrands(): Promise<Brand[]>
   getVenues(type?: VenueType): Promise<Venue[]>
   getExperiences(): Promise<Experience[]>
-  getEvents(): Promise<EventItem[]>
+  /** Programación recurrente del Village (siempre-activa + rotativa). */
+  getPrograms(): Promise<Program[]>
   getArticles(): Promise<Article[]>
   getVisitInfo(): Promise<VisitInfo>
+  getMapPoints(): Promise<MapPoint[]>
 }

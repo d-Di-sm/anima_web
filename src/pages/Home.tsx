@@ -1,33 +1,43 @@
-import { Seo } from '../lib/seo'
+import { buildDestinationJsonLd, Seo } from '../lib/seo'
 import { DiscoverBlocks } from '../components/sections/DiscoverBlocks'
 import { EditorialIntro } from '../components/sections/EditorialIntro'
-import { EventsStrip } from '../components/sections/EventsStrip'
-import { FeaturedExperiences } from '../components/sections/FeaturedExperiences'
 import { HeroCinematic } from '../components/sections/HeroCinematic'
 import { JournalFeed } from '../components/sections/JournalFeed'
+import { ProgrammingStrip } from '../components/sections/ProgrammingStrip'
 import { VisitPreview } from '../components/sections/VisitPreview'
 import {
   useArticles,
-  useEvents,
-  useExperiences,
+  useMapPoints,
   usePage,
   usePages,
+  usePrograms,
   useSiteSettings,
   useVisitInfo,
 } from '../content/hooks'
 import type { PageId } from '../content/types'
+import { useLenis } from '../app/providers/SmoothScrollProvider'
+import { useScrollTriggerSync } from '../motion/useGsap'
 
-/** Orden narrativo de los mundos en la sección Discover. */
-const DISCOVER_ORDER: PageId[] = ['retail', 'dining', 'architecture', 'art', 'wellness']
+/**
+ * Estructura del home aprobada (auditoría, jul 2026):
+ * Hero → Introducción/About → Discover the Village (Retail · Dining ·
+ * Art & Culture · Wellness · Nature como paneles) → Community & Programming →
+ * Journal → Visit + Mapa → Footer. La arquitectura vive en la intro, Discover,
+ * Nature y Journal — no como sección propia.
+ */
+const DISCOVER_ORDER: PageId[] = ['retail', 'dining', 'art', 'wellness', 'nature']
 
 export default function Home() {
   const { data: settings } = useSiteSettings()
   const { data: homePage } = usePage('home')
   const { data: pages } = usePages()
-  const { data: experiences } = useExperiences()
-  const { data: events } = useEvents()
+  const { data: programs } = usePrograms()
   const { data: articles } = useArticles()
   const { data: visitInfo } = useVisitInfo()
+  const { data: mapPoints } = useMapPoints()
+
+  // El home usa scrub (GSAP): mantiene ScrollTrigger en fase con Lenis.
+  useScrollTriggerSync(useLenis())
 
   const discoverPages = DISCOVER_ORDER.map((id) => pages?.find((page) => page.id === id)).filter(
     (page) => page !== undefined,
@@ -35,7 +45,12 @@ export default function Home() {
 
   return (
     <>
-      <Seo description={settings?.heroTagline} />
+      <Seo
+        description={settings?.heroTagline}
+        path="/"
+        imageId={settings?.heroImage.imageId}
+        jsonLd={settings && visitInfo ? buildDestinationJsonLd(settings, visitInfo) : undefined}
+      />
 
       {settings && (
         <HeroCinematic
@@ -44,13 +59,15 @@ export default function Home() {
           image={settings.heroImage}
           ctaLabel="Discover"
           ctaTo="/discover"
+          nextSectionId="intro"
         />
       )}
 
       {homePage && (
         <EditorialIntro
-          eyebrow="Nuestra historia"
-          title="Un pueblo, no un mall."
+          id="intro"
+          eyebrow="Ánima Village · Cabo del Sol"
+          title={homePage.tagline}
           paragraphs={homePage.intro}
           image={homePage.hero}
         />
@@ -58,13 +75,11 @@ export default function Home() {
 
       {discoverPages.length > 0 && <DiscoverBlocks pages={discoverPages} />}
 
-      {experiences && <FeaturedExperiences experiences={experiences.filter((e) => e.featured)} />}
-
-      {events && <EventsStrip events={events.filter((e) => e.featured)} />}
+      {programs && <ProgrammingStrip programs={programs.filter((p) => p.featured)} />}
 
       {articles && <JournalFeed articles={articles.filter((a) => a.featured)} />}
 
-      {visitInfo && <VisitPreview visitInfo={visitInfo} />}
+      {visitInfo && <VisitPreview visitInfo={visitInfo} mapPoints={mapPoints} />}
     </>
   )
 }
